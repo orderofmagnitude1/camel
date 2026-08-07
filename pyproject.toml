@@ -40,7 +40,7 @@ pydantic = ">=1.9,<2.10"
 eval-type-backport = "0.2.0"
 curl_cffi = "0.6.2"
 pandoc = "*"
-pillow = "^10.2.0"
+pillow = ">=10.2,<13.0"
 
 # model-platforms
 litellm = { version = "^1.38.1", optional = true }
